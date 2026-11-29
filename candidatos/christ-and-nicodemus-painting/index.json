@@ -1,0 +1,137 @@
+{
+  "busca": "Christ and Nicodemus painting",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Jacob_Jordaens_-_Christ_instructing_Nicodemus.jpg",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/01.jpg",
+      "largura": 2231,
+      "altura": 3000,
+      "licenca": "Public domain",
+      "titulo": "Christ instructing Nicodemus",
+      "artista": "Jacob Jordaens",
+      "data": "between 1615 and 1635"
+    },
+    {
+      "n": 2,
+      "commons": "File:\"Christ_and_Nicodemus\"_-_NARA_-_559136.jpg",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/02.jpg",
+      "largura": 3000,
+      "altura": 2340,
+      "licenca": "Public domain",
+      "titulo": "Christ and Nicodemus",
+      "artista": "Henry Ossawa Tanner",
+      "data": ""
+    },
+    {
+      "n": 3,
+      "commons": "File:Pietà_(The_Dead_Christ_Mourned_by_Nicodemus_and_Two_Angels)_A16086.jpg",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/03.jpg",
+      "largura": 4000,
+      "altura": 2123,
+      "licenca": "Public domain",
+      "titulo": "Pietà (The Dead Christ Mourned by Nicodemus and Two Angels)",
+      "artista": "Filippino Lippi",
+      "data": "circa 1500"
+    },
+    {
+      "n": 4,
+      "commons": "File:John_La_Farge_-_Visit_of_Nicodemus_to_Christ_-_1909.7.37_-_Smithsonian_American_Art_Museum.jpg",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/04.jpg",
+      "largura": 1148,
+      "altura": 1400,
+      "licenca": "Public domain",
+      "titulo": "Visit of Nicodemus to Christ",
+      "artista": "John La Farge",
+      "data": "1880"
+    },
+    {
+      "n": 5,
+      "commons": "File:Nicodemus_Visiting_Jesus,_by_Henry_Ossawa_Tanner.jpg",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/05.jpg",
+      "largura": 2400,
+      "altura": 2100,
+      "licenca": "Public domain",
+      "titulo": "Nicodemus Visiting Jesus, by Henry Ossawa Tanner",
+      "artista": "Henry Ossawa Tanner",
+      "data": "1899"
+    },
+    {
+      "n": 6,
+      "commons": "File:Nicodemus_Visiting_Jesus,_by_Henry_Ossawa_Tanner_adjusted3.jpg",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/06.jpg",
+      "largura": 2400,
+      "altura": 2100,
+      "licenca": "Public domain",
+      "titulo": "Nicodemus Visiting Jesus, by Henry Ossawa Tanner adjusted3",
+      "artista": "Henry Ossawa Tanner",
+      "data": "1899"
+    },
+    {
+      "n": 7,
+      "commons": "File:\"Christ_and_Nicodemus\"_-_NARA_-_559136.tif",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/07.jpg",
+      "largura": 3000,
+      "altura": 2340,
+      "licenca": "Public domain",
+      "titulo": "Christ and Nicodemus",
+      "artista": "Unknown author Unknown author or not provided",
+      "data": ""
+    },
+    {
+      "n": 8,
+      "commons": "File:Nicodemus_Visiting_Jesus,_by_Henry_Ossawa_Tanner_adjusted.jpg",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/08.jpg",
+      "largura": 2400,
+      "altura": 2100,
+      "licenca": "Public domain",
+      "titulo": "Nicodemus Visiting Jesus, by Henry Ossawa Tanner adjusted",
+      "artista": "Henry Ossawa Tanner",
+      "data": "1899"
+    },
+    {
+      "n": 9,
+      "commons": "File:Nicodemus_Visiting_Jesus,_by_Henry_Ossawa_Tanner_adjusted_lighter.jpg",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/09.jpg",
+      "largura": 2400,
+      "altura": 2100,
+      "licenca": "Public domain",
+      "titulo": "Nicodemus Visiting Jesus, by Henry Ossawa Tanner adjusted lighter",
+      "artista": "Henry Ossawa Tanner",
+      "data": "1899"
+    },
+    {
+      "n": 10,
+      "commons": "File:Perugino_(Pietro_di_Cristoforo_Vannucci)_-_Dead_Christ_with_Joseph_of_Arimathea_and_Nicodemus_(Sepulcrum_Christi)_-_1955.947_-_Clark_Art_Institute.tiff",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/10.jpg",
+      "largura": 4901,
+      "altura": 6686,
+      "licenca": "Public domain",
+      "titulo": "Dead Christ with Joseph of Arimathea and Nicodemus (Sepulcrum Christi)",
+      "artista": "Pietro Montanini",
+      "data": "between circa 1494 and circa 1498"
+    },
+    {
+      "n": 11,
+      "commons": "File:Filippino_Lippi,_Pietà_(The_Dead_Christ_Mourned_by_Nicodemus_and_Two_Angels),_c._1500,_NGA_41701.jpg",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/11.jpg",
+      "largura": 4000,
+      "altura": 2116,
+      "licenca": "CC0",
+      "titulo": "Pietà (The Dead Christ Mourned by Nicodemus and Two Angels)",
+      "artista": "Filippino Lippi",
+      "data": "circa 1500"
+    },
+    {
+      "n": 12,
+      "commons": "File:Brooklyn_Museum_-_Nicodemus_(Nicodème)_-_James_Tissot_-_overall.jpg",
+      "miniatura": "candidatos/christ-and-nicodemus-painting/12.jpg",
+      "largura": 1199,
+      "altura": 1361,
+      "licenca": "Public domain",
+      "titulo": "Nicodemus",
+      "artista": "James Tissot",
+      "data": "between 1886 and 1894"
+    }
+  ]
+}
