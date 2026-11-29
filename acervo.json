@@ -427,5 +427,49 @@
     "licenca": "Public domain",
     "largura_original": 2000,
     "altura_original": 1573
+  },
+  {
+    "commons": "File:Jacob_Jordaens_-_Christ_instructing_Nicodemus.jpg",
+    "arquivo": "pinturas/jacob-jordaens-christ-instructing-nicodemus.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AJacob_Jordaens_-_Christ_instructing_Nicodemus.jpg",
+    "titulo": "Christ instructing Nicodemus",
+    "artista": "Jacob Jordaens",
+    "data": "between 1615 and 1635",
+    "licenca": "Public domain",
+    "largura_original": 2231,
+    "altura_original": 3000
+  },
+  {
+    "commons": "File:John_La_Farge_-_Visit_of_Nicodemus_to_Christ_-_1909.7.37_-_Smithsonian_American_Art_Museum.jpg",
+    "arquivo": "pinturas/john-la-farge-visit-of-nicodemus-to-christ-1909-7-37-smithsonian-american-art-mu.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AJohn_La_Farge_-_Visit_of_Nicodemus_to_Christ_-_1909.7.37_-_Smithsonian_American_Art_Museum.jpg",
+    "titulo": "Visit of Nicodemus to Christ",
+    "artista": "John La Farge",
+    "data": "1880",
+    "licenca": "Public domain",
+    "largura_original": 1148,
+    "altura_original": 1400
+  },
+  {
+    "commons": "File:Anthony_van_Dyck_-_The_Brazen_Serpent.jpg",
+    "arquivo": "pinturas/anthony-van-dyck-the-brazen-serpent.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AAnthony_van_Dyck_-_The_Brazen_Serpent.jpg",
+    "titulo": "The Brazen Serpent",
+    "artista": "Anthony van Dyck",
+    "data": "between 1618 and 1620",
+    "licenca": "Public domain",
+    "largura_original": 2699,
+    "altura_original": 2362
+  },
+  {
+    "commons": "File:Cristo_crucificado.jpg",
+    "arquivo": "pinturas/cristo-crucificado.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ACristo_crucificado.jpg",
+    "titulo": "Christ Crucified",
+    "artista": "Diego Velázquez",
+    "data": "circa 1632",
+    "licenca": "Public domain",
+    "largura_original": 2046,
+    "altura_original": 3051
   }
 ]
