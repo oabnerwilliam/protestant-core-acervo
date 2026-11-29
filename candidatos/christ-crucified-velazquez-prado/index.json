@@ -1,0 +1,27 @@
+{
+  "busca": "Christ Crucified Velazquez Prado",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Cristo_crucificado.jpg",
+      "miniatura": "candidatos/christ-crucified-velazquez-prado/01.jpg",
+      "largura": 2046,
+      "altura": 3051,
+      "licenca": "Public domain",
+      "titulo": "Christ Crucified",
+      "artista": "Diego Velázquez",
+      "data": "circa 1632"
+    },
+    {
+      "n": 2,
+      "commons": "File:Diego_Velázquez_007.jpg",
+      "miniatura": "candidatos/christ-crucified-velazquez-prado/02.jpg",
+      "largura": 1576,
+      "altura": 2346,
+      "licenca": "Public domain",
+      "titulo": "Christ Crucified",
+      "artista": "Diego Velázquez",
+      "data": "circa 1632"
+    }
+  ]
+}
