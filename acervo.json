@@ -504,5 +504,60 @@
     "licenca": "Public domain",
     "largura_original": 2250,
     "altura_original": 1741
+  },
+  {
+    "commons": "File:Otto_van_Veen_-_De_roeping_van_Zacheus,_zittend_in_een_vijgenboom_-_479_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+    "arquivo": "pinturas/otto-van-veen-de-roeping-van-zacheus-zittend-in-een-vijgenboom-479-royal-museum-.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AOtto_van_Veen_-_De_roeping_van_Zacheus%2C_zittend_in_een_vijgenboom_-_479_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+    "titulo": "Christus en de tollenaar Zacheus (Het meerseniersaltaar) The Calling of Zacchaeus who is Sitting in a Fig Tree",
+    "artista": "Otto van Veen",
+    "data": "between 1605 and 1607",
+    "licenca": "Public domain",
+    "largura_original": 3282,
+    "altura_original": 5406
+  },
+  {
+    "commons": "File:Christus_roept_Zacheus,_RP-T-1898-A-4083.jpg",
+    "arquivo": "pinturas/christus-roept-zacheus-rp-t-1898-a-4083.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AChristus_roept_Zacheus%2C_RP-T-1898-A-4083.jpg",
+    "titulo": "Christus roept Zacheus, RP-T-1898-A-4083",
+    "artista": "Rijksmuseum",
+    "data": "between 1660 and 1712",
+    "licenca": "CC0",
+    "largura_original": 5620,
+    "altura_original": 4258
+  },
+  {
+    "commons": "File:Christus_en_Zacheüs,_RP-T-1879-A-59.jpg",
+    "arquivo": "pinturas/christus-en-zacheus-rp-t-1879-a-59.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AChristus_en_Zache%C3%BCs%2C_RP-T-1879-A-59.jpg",
+    "titulo": "Christus en Zacheüs, RP-T-1879-A-59",
+    "artista": "Rijksmuseum",
+    "data": "1660",
+    "licenca": "CC0",
+    "largura_original": 4174,
+    "altura_original": 5492
+  },
+  {
+    "commons": "File:Hristos_i_Zakhey_(Coninxloo).jpg",
+    "arquivo": "pinturas/hristos-i-zakhey-coninxloo.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AHristos_i_Zakhey_%28Coninxloo%29.jpg",
+    "titulo": "Jezus en Zacheüs Jesus and Zacchaeus",
+    "artista": "Gillis van Coninxloo",
+    "data": "between 1560 and 1607",
+    "licenca": "Public domain",
+    "largura_original": 2048,
+    "altura_original": 1224
+  },
+  {
+    "commons": "File:Marinus_Claeszoon_van_Reymerswaele_-_Tax_collectors_-_M.Ob.592_MNW_-_National_Museum_in_Warsaw.jpg",
+    "arquivo": "pinturas/marinus-claeszoon-van-reymerswaele-tax-collectors-m-ob-592-mnw-national-museum-i.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AMarinus_Claeszoon_van_Reymerswaele_-_Tax_collectors_-_M.Ob.592_MNW_-_National_Museum_in_Warsaw.jpg",
+    "titulo": "Tax collectors",
+    "artista": "After Marinus van Reymerswaele",
+    "data": "between 1600 and 1649",
+    "licenca": "Public domain",
+    "largura_original": 3226,
+    "altura_original": 4000
   }
 ]
