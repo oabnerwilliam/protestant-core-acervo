@@ -471,5 +471,38 @@
     "licenca": "Public domain",
     "largura_original": 2046,
     "altura_original": 3051
+  },
+  {
+    "commons": "File:Tridentinum2.jpg",
+    "arquivo": "pinturas/tridentinum2.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ATridentinum2.jpg",
+    "titulo": "Le Concile de Trente (vingt-troisième session, 15 juillet 1563, dans la nef centrale de la cathédrale San Vigilio de Trente) The Council of Trent (twenty-third session, July 15, 1563, in the central nave of San Vigilio Cathedral, Trent)",
+    "artista": "Formerly attributed to Titian",
+    "data": "between 1550 and 1600",
+    "licenca": "Public domain",
+    "largura_original": 1631,
+    "altura_original": 1132
+  },
+  {
+    "commons": "File:Portrait_of_Pope_Paul_III_Farnese_(by_Titian)_-_National_Museum_of_Capodimonte.jpg",
+    "arquivo": "pinturas/portrait-of-pope-paul-iii-farnese-by-titian-national-museum-of-capodimonte.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3APortrait_of_Pope_Paul_III_Farnese_%28by_Titian%29_-_National_Museum_of_Capodimonte.jpg",
+    "titulo": "Ritratto di Paolo III Portrait of Pope Paul III",
+    "artista": "Titian",
+    "data": "1543",
+    "licenca": "Public domain",
+    "largura_original": 2922,
+    "altura_original": 3813
+  },
+  {
+    "commons": "File:Raphael_-_St_Paul_Preaching_at_Athens_c.1515-6.jpg",
+    "arquivo": "pinturas/raphael-st-paul-preaching-at-athens-c-1515-6.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ARaphael_-_St_Paul_Preaching_at_Athens_c.1515-6.jpg",
+    "titulo": "Raphael - St Paul Preaching at Athens c.1515-6",
+    "artista": "Raphael",
+    "data": "",
+    "licenca": "Public domain",
+    "largura_original": 2250,
+    "altura_original": 1741
   }
 ]
