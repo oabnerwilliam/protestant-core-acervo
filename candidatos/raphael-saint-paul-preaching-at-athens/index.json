@@ -1,0 +1,71 @@
+{
+  "busca": "Raphael Saint Paul Preaching at Athens",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Raphael_-_St_Paul_Preaching_at_Athens_c.1515-6.jpg",
+      "miniatura": "candidatos/raphael-saint-paul-preaching-at-athens/01.jpg",
+      "largura": 2250,
+      "altura": 1741,
+      "licenca": "Public domain",
+      "titulo": "Raphael - St Paul Preaching at Athens c.1515-6",
+      "artista": "Raphael",
+      "data": ""
+    },
+    {
+      "n": 2,
+      "commons": "File:V&A_-_Raphael,_St_Paul_Preaching_in_Athens_(1515).jpg",
+      "miniatura": "candidatos/raphael-saint-paul-preaching-at-athens/02.jpg",
+      "largura": 1536,
+      "altura": 1182,
+      "licenca": "Public domain",
+      "titulo": "St Paul Preaching at Athens",
+      "artista": "Raphael",
+      "data": "1515"
+    },
+    {
+      "n": 3,
+      "commons": "File:Saint_Paul_preaching_in_Athens,_after_Raphael_MET_DP872698.jpg",
+      "miniatura": "candidatos/raphael-saint-paul-preaching-at-athens/03.jpg",
+      "largura": 3695,
+      "altura": 2745,
+      "licenca": "CC0",
+      "titulo": "Saint Paul preaching in Athens, after Raphael",
+      "artista": "Marcantonio Raimondi / After Raphael",
+      "data": "circa 1517"
+    },
+    {
+      "n": 4,
+      "commons": "File:St._Paul_preaching_at_Athens_(SM_4314z).png",
+      "miniatura": "candidatos/raphael-saint-paul-preaching-at-athens/04.jpg",
+      "largura": 7135,
+      "altura": 5706,
+      "licenca": "PDM-owner",
+      "titulo": "St. Paul preaching at Athens",
+      "artista": "Parmigianino",
+      "data": "Unknown date"
+    },
+    {
+      "n": 5,
+      "commons": "File:Raimondi_-_St._Paul_Preaching_in_Athens,_M28394.jpg",
+      "miniatura": "candidatos/raphael-saint-paul-preaching-at-athens/05.jpg",
+      "largura": 1600,
+      "altura": 1173,
+      "licenca": "Public domain",
+      "titulo": "Raimondi - St. Paul Preaching in Athens, M28394",
+      "artista": "Marcantonio Raimondi",
+      "data": "2011-03-1116c"
+    },
+    {
+      "n": 6,
+      "commons": "File:Fotoreproductie_van_een_prent,_voorstellende_de_prediking_van_Paulus_te_Athene,_RP-F-2001-7-33-22.jpg",
+      "miniatura": "candidatos/raphael-saint-paul-preaching-at-athens/06.jpg",
+      "largura": 3936,
+      "altura": 2884,
+      "licenca": "CC0",
+      "titulo": "Fotoreproductie van een prent, voorstellende de prediking van Paulus te Athene, RP-F-2001-7-33-22",
+      "artista": "Rijksmuseum",
+      "data": "ca. 1872 - in of voor 1882"
+    }
+  ]
+}

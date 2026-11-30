@@ -1,0 +1,38 @@
+{
+  "busca": "Christ and the Pharisees Tribute Money Titian",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:The_Tribute_Money-_two_Pharisees,_one_holding_out_a_coin_in_his_right_hand,_approach_Christ_from_the_left_MET_DP832653.jpg",
+      "miniatura": "candidatos/christ-and-the-pharisees-tribute-money-titian/01.jpg",
+      "largura": 1504,
+      "altura": 1755,
+      "licenca": "CC0",
+      "titulo": "The Tribute Money: two Pharisees, one holding out a coin in his right hand, approach Christ from the left",
+      "artista": "Martino Rota / Titian",
+      "data": "after ca. 1560–68"
+    },
+    {
+      "n": 2,
+      "commons": "File:Domenico_Fetti_-_Christ_and_the_Tribute_Money_-_Walters_37582.jpg",
+      "miniatura": "candidatos/christ-and-the-pharisees-tribute-money-titian/02.jpg",
+      "largura": 1251,
+      "altura": 1799,
+      "licenca": "Public domain",
+      "titulo": "Christ and the Tribute Money",
+      "artista": "Domenico Fetti / After Titian",
+      "data": "between circa 1618 and circa 1620"
+    },
+    {
+      "n": 3,
+      "commons": "File:The_art_of_the_Dresden_gallery;_notes_and_observations_upon_the_old_and_modern_masters_and_paintings_in_the_royal_collection_(1907)_(14777829634).jpg",
+      "miniatura": "candidatos/christ-and-the-pharisees-tribute-money-titian/03.jpg",
+      "largura": 1512,
+      "altura": 2008,
+      "licenca": "No restrictions",
+      "titulo": "The art of the Dresden gallery; notes and observations upon the old and modern masters and paintings in the royal collection (1907) (14777829634)",
+      "artista": "Internet Archive Book Images",
+      "data": "1907"
+    }
+  ]
+}
