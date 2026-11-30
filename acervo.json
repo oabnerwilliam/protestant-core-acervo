@@ -559,5 +559,49 @@
     "licenca": "Public domain",
     "largura_original": 3226,
     "altura_original": 4000
+  },
+  {
+    "commons": "File:Rembrandt_St._Paul_in_Prison.jpg",
+    "arquivo": "pinturas/rembrandt-st-paul-in-prison.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ARembrandt_St._Paul_in_Prison.jpg",
+    "titulo": "The apostle Paul in prison",
+    "artista": "Rembrandt",
+    "data": "1627",
+    "licenca": "Public domain",
+    "largura_original": 2357,
+    "altura_original": 2867
+  },
+  {
+    "commons": "File:Peter_Paul_Rubens_-_Christ_on_the_Cross_-_WGA20431.jpg",
+    "arquivo": "pinturas/peter-paul-rubens-christ-on-the-cross-wga20431.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3APeter_Paul_Rubens_-_Christ_on_the_Cross_-_WGA20431.jpg",
+    "titulo": "Christ on the Cross",
+    "artista": "Peter Paul Rubens",
+    "data": "circa 1628",
+    "licenca": "Public domain",
+    "largura_original": 2560,
+    "altura_original": 3501
+  },
+  {
+    "commons": "File:Murillo_-_Christ_on_the_Cross,_1660-70.png",
+    "arquivo": "pinturas/murillo-christ-on-the-cross-1660-70.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AMurillo_-_Christ_on_the_Cross%2C_1660-70.png",
+    "titulo": "Christ on the Cross",
+    "artista": "Bartolomé Esteban Murillo",
+    "data": "from 1660 until 1670",
+    "licenca": "Public domain",
+    "largura_original": 2453,
+    "altura_original": 4563
+  },
+  {
+    "commons": "File:The_Crucifixion,_from_The_Small_Passion_MET_DP816039.jpg",
+    "arquivo": "pinturas/the-crucifixion-from-the-small-passion-met-dp816039.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AThe_Crucifixion%2C_from_The_Small_Passion_MET_DP816039.jpg",
+    "titulo": "The Crucifixion, from The Small Passion",
+    "artista": "Albrecht Dürer",
+    "data": "circa 1509",
+    "licenca": "CC0",
+    "largura_original": 2184,
+    "altura_original": 2894
   }
 ]
