@@ -1,0 +1,82 @@
+{
+  "busca": "Christ and Zacchaeus painting",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Roundel_with_Christ_and_Zacchaeus_MET_cdi32-24-44.jpg",
+      "miniatura": "candidatos/christ-and-zacchaeus-painting/01.jpg",
+      "largura": 2212,
+      "altura": 2212,
+      "licenca": "CC0",
+      "titulo": "Roundel with Christ and Zacchaeus",
+      "artista": "anonymous",
+      "data": "between 1500 and 1510"
+    },
+    {
+      "n": 2,
+      "commons": "File:Niels_Larsen_Stevns-_Zakæus.jpg",
+      "miniatura": "candidatos/christ-and-zacchaeus-painting/02.jpg",
+      "largura": 1565,
+      "altura": 1255,
+      "licenca": "Public domain",
+      "titulo": "Kristus og Zakæus Christ And Zacchaeus",
+      "artista": "Niels Larsen Stevns",
+      "data": "1913"
+    },
+    {
+      "n": 3,
+      "commons": "File:Sagritz_-_Pfarrkirche_-_Vorhalle_-_Jesus_und_Zachäus.jpg",
+      "miniatura": "candidatos/christ-and-zacchaeus-painting/03.jpg",
+      "largura": 2993,
+      "altura": 2522,
+      "licenca": "CC0",
+      "titulo": "Sagritz - Pfarrkirche - Vorhalle - Jesus und Zachäus",
+      "artista": "Neithan90",
+      "data": "2010-11-04"
+    },
+    {
+      "n": 4,
+      "commons": "File:Christus_en_Zacheüs,_RP-T-1879-A-59.jpg",
+      "miniatura": "candidatos/christ-and-zacchaeus-painting/04.jpg",
+      "largura": 4174,
+      "altura": 5492,
+      "licenca": "CC0",
+      "titulo": "Christus en Zacheüs, RP-T-1879-A-59",
+      "artista": "Rijksmuseum",
+      "data": "1660"
+    },
+    {
+      "n": 5,
+      "commons": "File:Hristos_i_Zakhey_(Coninxloo).jpg",
+      "miniatura": "candidatos/christ-and-zacchaeus-painting/05.jpg",
+      "largura": 2048,
+      "altura": 1224,
+      "licenca": "Public domain",
+      "titulo": "Jezus en Zacheüs Jesus and Zacchaeus",
+      "artista": "Gillis van Coninxloo",
+      "data": "between 1560 and 1607"
+    },
+    {
+      "n": 6,
+      "commons": "File:Otto_van_Veen_-_De_roeping_van_Zacheus,_zittend_in_een_vijgenboom_-_479_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+      "miniatura": "candidatos/christ-and-zacchaeus-painting/06.jpg",
+      "largura": 3282,
+      "altura": 5406,
+      "licenca": "Public domain",
+      "titulo": "Christus en de tollenaar Zacheus (Het meerseniersaltaar) The Calling of Zacchaeus who is Sitting in a Fig Tree",
+      "artista": "Otto van Veen",
+      "data": "between 1605 and 1607"
+    },
+    {
+      "n": 7,
+      "commons": "File:Christus_roept_Zacheus,_RP-T-1898-A-4083.jpg",
+      "miniatura": "candidatos/christ-and-zacchaeus-painting/07.jpg",
+      "largura": 5620,
+      "altura": 4258,
+      "licenca": "CC0",
+      "titulo": "Christus roept Zacheus, RP-T-1898-A-4083",
+      "artista": "Rijksmuseum",
+      "data": "between 1660 and 1712"
+    }
+  ]
+}
