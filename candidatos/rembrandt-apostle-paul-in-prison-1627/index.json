@@ -1,0 +1,27 @@
+{
+  "busca": "Rembrandt Apostle Paul in Prison 1627",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Rembrandt_St._Paul_in_Prison.jpg",
+      "miniatura": "candidatos/rembrandt-apostle-paul-in-prison-1627/01.jpg",
+      "largura": 2357,
+      "altura": 2867,
+      "licenca": "Public domain",
+      "titulo": "The apostle Paul in prison",
+      "artista": "Rembrandt",
+      "data": "1627"
+    },
+    {
+      "n": 2,
+      "commons": "File:1627_Rembrandt_Paulus_im_Gefängnis_Staatsgalerie_Stuttgart_anagoria.JPG",
+      "miniatura": "candidatos/rembrandt-apostle-paul-in-prison-1627/02.jpg",
+      "largura": 3168,
+      "altura": 3727,
+      "licenca": "Public domain",
+      "titulo": "The apostle Paul in prison",
+      "artista": "Rembrandt",
+      "data": "1627"
+    }
+  ]
+}

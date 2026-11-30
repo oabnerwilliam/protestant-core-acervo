@@ -1,0 +1,82 @@
+{
+  "busca": "Albrecht Durer Crucifixion woodcut Small Passion",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Crucifixion,_from_the_Small_Woodcut_Passion_MET_DT10618.jpg",
+      "miniatura": "candidatos/albrecht-durer-crucifixion-woodcut-small-passion/01.jpg",
+      "largura": 2890,
+      "altura": 3722,
+      "licenca": "CC0",
+      "titulo": "Crucifixion, from the Small Woodcut Passion",
+      "artista": "Albrecht Dürer",
+      "data": "Unknown date"
+    },
+    {
+      "n": 2,
+      "commons": "File:Crucifixion,_from_the_Small_Woodcut_Passion_MET_DP820402.jpg",
+      "miniatura": "candidatos/albrecht-durer-crucifixion-woodcut-small-passion/02.jpg",
+      "largura": 2212,
+      "altura": 2861,
+      "licenca": "CC0",
+      "titulo": "Crucifixion, from the Small Woodcut Passion",
+      "artista": "Albrecht Dürer",
+      "data": "Unknown date"
+    },
+    {
+      "n": 3,
+      "commons": "File:The_Crucifixion,_from_The_Small_Passion_MET_DP816039.jpg",
+      "miniatura": "candidatos/albrecht-durer-crucifixion-woodcut-small-passion/03.jpg",
+      "largura": 2184,
+      "altura": 2894,
+      "licenca": "CC0",
+      "titulo": "The Crucifixion, from The Small Passion",
+      "artista": "Albrecht Dürer",
+      "data": "circa 1509"
+    },
+    {
+      "n": 4,
+      "commons": "File:The_Crucifixion,_from_The_Small_Passion_MET_DP816054.jpg",
+      "miniatura": "candidatos/albrecht-durer-crucifixion-woodcut-small-passion/04.jpg",
+      "largura": 2245,
+      "altura": 2943,
+      "licenca": "CC0",
+      "titulo": "The Crucifixion, from The Small Passion",
+      "artista": "Albrecht Dürer",
+      "data": "circa 1509"
+    },
+    {
+      "n": 5,
+      "commons": "File:Albrecht_Dürer_-_The_Crucifixion_(NGA_1943.3.3656).jpg",
+      "miniatura": "candidatos/albrecht-durer-crucifixion-woodcut-small-passion/05.jpg",
+      "largura": 2282,
+      "altura": 3000,
+      "licenca": "Public domain",
+      "titulo": "The Crucifixion",
+      "artista": "Albrecht Dürer",
+      "data": "probably c. 1509/1510"
+    },
+    {
+      "n": 6,
+      "commons": "File:Albrecht_Dürer,_The_Crucifixion,_probably_c._1509-1510,_NGA_6774.jpg",
+      "miniatura": "candidatos/albrecht-durer-crucifixion-woodcut-small-passion/06.jpg",
+      "largura": 3043,
+      "altura": 4000,
+      "licenca": "CC0",
+      "titulo": "The Crucifixion",
+      "artista": "Albrecht Dürer",
+      "data": "between circa 1509 and circa 1510"
+    },
+    {
+      "n": 7,
+      "commons": "File:Kruisiging_De_kleine_Passie_(serietitel),_RP-P-OB-1344.jpg",
+      "miniatura": "candidatos/albrecht-durer-crucifixion-woodcut-small-passion/07.jpg",
+      "largura": 4466,
+      "altura": 5842,
+      "licenca": "CC0",
+      "titulo": "Kruisiging De kleine Passie (serietitel), RP-P-OB-1344",
+      "artista": "Rijksmuseum",
+      "data": "1509"
+    }
+  ]
+}
