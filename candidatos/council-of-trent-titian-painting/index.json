@@ -1,0 +1,38 @@
+{
+  "busca": "Council of Trent Titian painting",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Military_and_religious_life_in_the_Middle_Ages_and_at_the_period_of_the_Renaissance_(1870)_(14782809064).jpg",
+      "miniatura": "candidatos/council-of-trent-titian-painting/01.jpg",
+      "largura": 3120,
+      "altura": 2023,
+      "licenca": "No restrictions",
+      "titulo": "Military and religious life in the Middle Ages and at the period of the Renaissance (1870) (14782809064)",
+      "artista": "Internet Archive Book Images",
+      "data": "1870"
+    },
+    {
+      "n": 2,
+      "commons": "File:Tridentinum2.jpg",
+      "miniatura": "candidatos/council-of-trent-titian-painting/02.jpg",
+      "largura": 1631,
+      "altura": 1132,
+      "licenca": "Public domain",
+      "titulo": "Le Concile de Trente (vingt-troisième session, 15 juillet 1563, dans la nef centrale de la cathédrale San Vigilio de Trente) The Council of Trent (twenty-third session, July 15, 1563, in the central nave of San Vigilio Cathedral, Trent)",
+      "artista": "Formerly attributed to Titian",
+      "data": "between 1550 and 1600"
+    },
+    {
+      "n": 3,
+      "commons": "File:Tridentinum.jpg",
+      "miniatura": "candidatos/council-of-trent-titian-painting/03.jpg",
+      "largura": 1631,
+      "altura": 1132,
+      "licenca": "Public domain",
+      "titulo": "Le Concile de Trente (vingt-troisième session, 15 juillet 1563, dans la nef centrale de la cathédrale San Vigilio de Trente) The Council of Trent (twenty-third session, July 15, 1563, in the central nave of San Vigilio Cathedral, Trent)",
+      "artista": "Formerly attributed to Titian",
+      "data": "between 1550 and 1600"
+    }
+  ]
+}
