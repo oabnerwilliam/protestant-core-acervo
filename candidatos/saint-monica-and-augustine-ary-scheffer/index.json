@@ -1,0 +1,38 @@
+{
+  "busca": "Saint Monica and Augustine Ary Scheffer",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Saint_Augustine_and_Saint_Monica.jpg",
+      "miniatura": "candidatos/saint-monica-and-augustine-ary-scheffer/01.jpg",
+      "largura": 1242,
+      "altura": 1600,
+      "licenca": "Public domain",
+      "titulo": "Saints Augustine and Monica",
+      "artista": "Ary Scheffer",
+      "data": "1854"
+    },
+    {
+      "n": 2,
+      "commons": "File:Scheffer,_Ary_-_Saint_Augustin_et_Sainte_Monique_-_88.45_-_Musée_de_la_Vie_romantique.jpg",
+      "miniatura": "candidatos/saint-monica-and-augustine-ary-scheffer/02.jpg",
+      "largura": 3520,
+      "altura": 4500,
+      "licenca": "Public domain",
+      "titulo": "Saint Augustin et Sainte Monique",
+      "artista": "Ary Scheffer",
+      "data": "19 th century"
+    },
+    {
+      "n": 3,
+      "commons": "File:Sainte_Monique.jpg",
+      "miniatura": "candidatos/saint-monica-and-augustine-ary-scheffer/03.jpg",
+      "largura": 2040,
+      "altura": 2640,
+      "licenca": "Public domain",
+      "titulo": "Saint Augustin et Sainte Monique",
+      "artista": "Ary Scheffer",
+      "data": "by 1858"
+    }
+  ]
+}
