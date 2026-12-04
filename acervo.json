@@ -603,5 +603,38 @@
     "licenca": "CC0",
     "largura_original": 2184,
     "altura_original": 2894
+  },
+  {
+    "commons": "File:Anthony_van_Dyck_-_The_Apostle_Saint_Paul.jpg",
+    "arquivo": "pinturas/anthony-van-dyck-the-apostle-saint-paul.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AAnthony_van_Dyck_-_The_Apostle_Saint_Paul.jpg",
+    "titulo": "The Apostle Saint Paul",
+    "artista": "Anthony van Dyck",
+    "data": "between 1618 and 1620",
+    "licenca": "Public domain",
+    "largura_original": 1104,
+    "altura_original": 1500
+  },
+  {
+    "commons": "File:Sandro_Botticelli_-_Saint_Augustin.jpg",
+    "arquivo": "pinturas/sandro-botticelli-saint-augustin.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ASandro_Botticelli_-_Saint_Augustin.jpg",
+    "titulo": "Saint Augustin dans son cabinet de travail",
+    "artista": "Sandro Botticelli",
+    "data": "circa 1480",
+    "licenca": "Public domain",
+    "largura_original": 1775,
+    "altura_original": 2758
+  },
+  {
+    "commons": "File:Scheffer,_Ary_-_Saint_Augustin_et_Sainte_Monique_-_88.45_-_Musée_de_la_Vie_romantique.jpg",
+    "arquivo": "pinturas/scheffer-ary-saint-augustin-et-sainte-monique-88-45-musee-de-la-vie-romantique.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AScheffer%2C_Ary_-_Saint_Augustin_et_Sainte_Monique_-_88.45_-_Mus%C3%A9e_de_la_Vie_romantique.jpg",
+    "titulo": "Saint Augustin et Sainte Monique",
+    "artista": "Ary Scheffer",
+    "data": "19 th century",
+    "licenca": "Public domain",
+    "largura_original": 3520,
+    "altura_original": 4500
   }
 ]
