@@ -1,0 +1,38 @@
+{
+  "busca": "Ascension of Christ Rembrandt painting",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Rembrandt_van_Rijn_192.jpg",
+      "miniatura": "candidatos/ascension-of-christ-rembrandt-painting/01.jpg",
+      "largura": 3274,
+      "altura": 4500,
+      "licenca": "Public domain",
+      "titulo": "The Ascension",
+      "artista": "Rembrandt",
+      "data": "1636"
+    },
+    {
+      "n": 2,
+      "commons": "File:Rembrandt_The_Ascension_1636_Oil_on_canvas_Alte_Pinakothek_Munich_Germany.jpg",
+      "miniatura": "candidatos/ascension-of-christ-rembrandt-painting/02.jpg",
+      "largura": 2068,
+      "altura": 2806,
+      "licenca": "Public domain",
+      "titulo": "The Ascension",
+      "artista": "Rembrandt",
+      "data": "1636"
+    },
+    {
+      "n": 3,
+      "commons": "File:Ascensión_Rembrandt_Munich.jpg",
+      "miniatura": "candidatos/ascension-of-christ-rembrandt-painting/03.jpg",
+      "largura": 3456,
+      "altura": 5184,
+      "licenca": "Public domain",
+      "titulo": "Ascensión Rembrandt Munich",
+      "artista": "Miguel Hermoso Cuesta",
+      "data": "2017-04-14 13:49:36"
+    }
+  ]
+}

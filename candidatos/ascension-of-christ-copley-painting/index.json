@@ -1,0 +1,16 @@
+{
+  "busca": "Ascension of Christ Copley painting",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Jesus_ascending_to_heaven.jpg",
+      "miniatura": "candidatos/ascension-of-christ-copley-painting/01.jpg",
+      "largura": 2802,
+      "altura": 3134,
+      "licenca": "Public domain",
+      "titulo": "Ascension",
+      "artista": "John Singleton Copley",
+      "data": "1775"
+    }
+  ]
+}

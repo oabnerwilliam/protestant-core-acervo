@@ -1,0 +1,27 @@
+{
+  "busca": "Ford Madox Brown Jesus washing Peter's feet",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Jesus_washing_Peter's_feet.jpg",
+      "miniatura": "candidatos/ford-madox-brown-jesus-washing-peter-s-feet/01.jpg",
+      "largura": 1800,
+      "altura": 1588,
+      "licenca": "Public domain",
+      "titulo": "Jesus Washing Peter’s Feet",
+      "artista": "Ford Madox Brown",
+      "data": "1852–6"
+    },
+    {
+      "n": 2,
+      "commons": "File:A_wanderer_in_London_(1906)_(14579921159).jpg",
+      "miniatura": "candidatos/ford-madox-brown-jesus-washing-peter-s-feet/02.jpg",
+      "largura": 1616,
+      "altura": 1450,
+      "licenca": "No restrictions",
+      "titulo": "A wanderer in London (1906) (14579921159)",
+      "artista": "Internet Archive Book Images",
+      "data": "1906"
+    }
+  ]
+}
