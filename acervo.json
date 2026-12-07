@@ -669,5 +669,38 @@
     "licenca": "Public domain",
     "largura_original": 3000,
     "altura_original": 1466
+  },
+  {
+    "commons": "File:(Albi)_Saint_Jacques_le_Mineur_1620_-_Georges_de_La_Tour_Inv.169.jpg",
+    "arquivo": "pinturas/albi-saint-jacques-le-mineur-1620-georges-de-la-tour-inv-169.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3A%28Albi%29_Saint_Jacques_le_Mineur_1620_-_Georges_de_La_Tour_Inv.169.jpg",
+    "titulo": "(Albi) Saint Jacques le Mineur 1620 - Georges de La Tour Inv.169",
+    "artista": "Didier Descouens",
+    "data": "Taken on 21 May 2021",
+    "licenca": "Public domain",
+    "largura_original": 5454,
+    "altura_original": 6799
+  },
+  {
+    "commons": "File:Rembrandt_Abraham's_Sacrifice_(Hermitage).jpg",
+    "arquivo": "pinturas/rembrandt-abraham-s-sacrifice-hermitage.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ARembrandt_Abraham%27s_Sacrifice_%28Hermitage%29.jpg",
+    "titulo": "Het offer van Isaac Sacrifice of Isaac",
+    "artista": "Rembrandt",
+    "data": "1635",
+    "licenca": "Public domain",
+    "largura_original": 2471,
+    "altura_original": 3633
+  },
+  {
+    "commons": "File:Rembrandt_Harmensz._van_Rijn_033.jpg",
+    "arquivo": "pinturas/rembrandt-harmensz-van-rijn-033.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ARembrandt_Harmensz._van_Rijn_033.jpg",
+    "titulo": "The Good Samaritan",
+    "artista": "Rembrandt",
+    "data": "after 1633",
+    "licenca": "Public domain",
+    "largura_original": 1534,
+    "altura_original": 1920
   }
 ]
