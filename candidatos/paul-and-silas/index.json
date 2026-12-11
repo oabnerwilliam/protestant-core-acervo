@@ -1,0 +1,38 @@
+{
+  "busca": "Paul and Silas",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Studies_for_'The_Conversion_of_the_Jailer_before_Saint_Paul_and_Silas'_MET_DT200976.jpg",
+      "miniatura": "candidatos/paul-and-silas/01.jpg",
+      "largura": 3811,
+      "altura": 2660,
+      "licenca": "CC0",
+      "titulo": "Studies for 'The Conversion of the Jailer before Saint Paul and Silas'",
+      "artista": "Nicolas de Plattemontagne",
+      "data": "1666"
+    },
+    {
+      "n": 2,
+      "commons": "File:Studies_for_'The_Conversion_of_the_Jailer_before_Saint_Paul_and_Silas'_MET_261472.jpg",
+      "miniatura": "candidatos/paul-and-silas/02.jpg",
+      "largura": 1912,
+      "altura": 1328,
+      "licenca": "CC0",
+      "titulo": "Studies for 'The Conversion of the Jailer before Saint Paul and Silas'",
+      "artista": "Nicolas de Plattemontagne",
+      "data": "1666"
+    },
+    {
+      "n": 3,
+      "commons": "File:Studies_for_'The_Conversion_of_the_Jailer_before_Saint_Paul_and_Silas'_MET_DP812025.jpg",
+      "miniatura": "candidatos/paul-and-silas/03.jpg",
+      "largura": 3827,
+      "altura": 2588,
+      "licenca": "CC0",
+      "titulo": "Studies for 'The Conversion of the Jailer before Saint Paul and Silas'",
+      "artista": "Nicolas de Plattemontagne",
+      "data": "1666"
+    }
+  ]
+}
