@@ -1,0 +1,60 @@
+{
+  "busca": "Conversion of the jailer",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Studies_for_'The_Conversion_of_the_Jailer_before_Saint_Paul_and_Silas'_MET_261472.jpg",
+      "miniatura": "candidatos/conversion-of-the-jailer/01.jpg",
+      "largura": 1912,
+      "altura": 1328,
+      "licenca": "CC0",
+      "titulo": "Studies for 'The Conversion of the Jailer before Saint Paul and Silas'",
+      "artista": "Nicolas de Plattemontagne",
+      "data": "1666"
+    },
+    {
+      "n": 2,
+      "commons": "File:Studies_for_'The_Conversion_of_the_Jailer_before_Saint_Paul_and_Silas'_MET_DT200976.jpg",
+      "miniatura": "candidatos/conversion-of-the-jailer/02.jpg",
+      "largura": 3811,
+      "altura": 2660,
+      "licenca": "CC0",
+      "titulo": "Studies for 'The Conversion of the Jailer before Saint Paul and Silas'",
+      "artista": "Nicolas de Plattemontagne",
+      "data": "1666"
+    },
+    {
+      "n": 3,
+      "commons": "File:Studies_for_'The_Conversion_of_the_Jailer_before_Saint_Paul_and_Silas'_MET_DP812025.jpg",
+      "miniatura": "candidatos/conversion-of-the-jailer/03.jpg",
+      "largura": 3827,
+      "altura": 2588,
+      "licenca": "CC0",
+      "titulo": "Studies for 'The Conversion of the Jailer before Saint Paul and Silas'",
+      "artista": "Nicolas de Plattemontagne",
+      "data": "1666"
+    },
+    {
+      "n": 4,
+      "commons": "File:Our_day_in_the_light_of_prophecy_and_providence_(1921)_(14591006610).jpg",
+      "miniatura": "candidatos/conversion-of-the-jailer/04.jpg",
+      "largura": 2201,
+      "altura": 3444,
+      "licenca": "No restrictions",
+      "titulo": "Our day in the light of prophecy and providence (1921) (14591006610)",
+      "artista": "Spicer, William Ambrose, 1866-",
+      "data": "1921"
+    },
+    {
+      "n": 5,
+      "commons": "File:Our_day_in_the_light_of_prophecy_and_providence_(1921)_(14797586443).jpg",
+      "miniatura": "candidatos/conversion-of-the-jailer/05.jpg",
+      "largura": 1952,
+      "altura": 1336,
+      "licenca": "No restrictions",
+      "titulo": "Our day in the light of prophecy and providence (1921) (14797586443)",
+      "artista": "Internet Archive Book Images",
+      "data": "1921"
+    }
+  ]
+}

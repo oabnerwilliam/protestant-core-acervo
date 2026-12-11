@@ -1,0 +1,49 @@
+{
+  "busca": "Paul and Silas freed from prison",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Bevrijding_van_Petrus_Paulus_en_Silas_in_Filippi_Handelingen_van_de_apostelen_(serietitel)_Den_Grooten_Emblemata_Sacra,_bestaande_in_meer_dan_vier_hondert_bybelsche_figuren,_zoo_des_Ouden_als_des_Nieuwen_Testaments_(se,_RP-P-2015-10-292.jpg",
+      "miniatura": "candidatos/paul-and-silas-freed-from-prison/01.jpg",
+      "largura": 5376,
+      "altura": 4202,
+      "licenca": "CC0",
+      "titulo": "Bevrijding van Petrus Paulus en Silas in Filippi Handelingen van de apostelen (serietitel) Den Grooten Emblemata Sacra, bestaande in meer dan vier hondert bybelsche figuren, zoo des Ouden als des Nieuwen Testaments (se, RP-P-2015-10-292",
+      "artista": "Rijksmuseum",
+      "data": "1591"
+    },
+    {
+      "n": 2,
+      "commons": "File:Acta_Apostolorum_(BM_1859,0514.265).jpg",
+      "miniatura": "candidatos/paul-and-silas-freed-from-prison/02.jpg",
+      "largura": 1600,
+      "altura": 1232,
+      "licenca": "Public domain",
+      "titulo": "Acta Apostolorum",
+      "artista": "Jan van der Straet Published by: Philips Galle",
+      "data": "1582 (or after)"
+    },
+    {
+      "n": 3,
+      "commons": "File:Acta_Apostolorum_(Acts_of_the_Apostles)_(BM_1954,0813.12.27).jpg",
+      "miniatura": "candidatos/paul-and-silas-freed-from-prison/03.jpg",
+      "largura": 1600,
+      "altura": 1224,
+      "licenca": "Public domain",
+      "titulo": "Acta Apostolorum (Acts of the Apostles)",
+      "artista": "Jan van der Straet Published by: Philips Galle",
+      "data": "1582"
+    },
+    {
+      "n": 4,
+      "commons": "File:Acta_Apostolorum_(Acts_of_the_Apostles)_(BM_1954,0813.11.22).jpg",
+      "miniatura": "candidatos/paul-and-silas-freed-from-prison/04.jpg",
+      "largura": 1600,
+      "altura": 1245,
+      "licenca": "Public domain",
+      "titulo": "Acta Apostolorum (Acts of the Apostles)",
+      "artista": "Jan van der Straet Published by: Philips Galle",
+      "data": "1582"
+    }
+  ]
+}
