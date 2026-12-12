@@ -746,5 +746,38 @@
     "licenca": "CC0",
     "largura_original": 4524,
     "altura_original": 3734
+  },
+  {
+    "commons": "File:Portrait_of_Erasmus_of_Rotterdam_(1466–1536),_by_Quentin_Matsys_-_Royal_Collection.jpg",
+    "arquivo": "pinturas/portrait-of-erasmus-of-rotterdam-14661536-by-quentin-matsys-royal-collection.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3APortrait_of_Erasmus_of_Rotterdam_%281466%E2%80%931536%29%2C_by_Quentin_Matsys_-_Royal_Collection.jpg",
+    "titulo": "Portrait of Erasmus of Rotterdam (1466–1536)",
+    "artista": "Quinten Massijs",
+    "data": "1517",
+    "licenca": "Public domain",
+    "largura_original": 1788,
+    "altura_original": 2000
+  },
+  {
+    "commons": "File:Holbein-erasmus.jpg",
+    "arquivo": "pinturas/holbein-erasmus.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AHolbein-erasmus.jpg",
+    "titulo": "Erasmus",
+    "artista": "Hans Holbein the Younger",
+    "data": "1523",
+    "licenca": "Public domain",
+    "largura_original": 1618,
+    "altura_original": 2290
+  },
+  {
+    "commons": "File:Luther_Das_Newe_Testament_Deutzsch_433_Apokalypse.JPG",
+    "arquivo": "pinturas/luther-das-newe-testament-deutzsch-433-apokalypse.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ALuther_Das_Newe_Testament_Deutzsch_433_Apokalypse.JPG",
+    "titulo": "Das Newe Testament Deutzsch",
+    "artista": "Martin Luther",
+    "data": "",
+    "licenca": "Public domain",
+    "largura_original": 1142,
+    "altura_original": 1609
   }
 ]
