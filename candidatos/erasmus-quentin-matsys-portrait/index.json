@@ -1,0 +1,82 @@
+{
+  "busca": "Erasmus Quentin Matsys portrait",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Portret_van_Desiderius_Erasmus_(1469?-1536)_Rijksmuseum_SK-A-166.jpeg",
+      "miniatura": "candidatos/erasmus-quentin-matsys-portrait/01.jpg",
+      "largura": 1813,
+      "altura": 2592,
+      "licenca": "Public domain",
+      "titulo": "Portret van Desiderius Erasmus (1469?-1536)",
+      "artista": "Quinten Massijs",
+      "data": "1535"
+    },
+    {
+      "n": 2,
+      "commons": "File:Portrait_of_Erasmus_of_Rotterdam_(1466–1536),_by_Quentin_Matsys_-_Rijksmuseum,_Amsterdam.jpg",
+      "miniatura": "candidatos/erasmus-quentin-matsys-portrait/02.jpg",
+      "largura": 2684,
+      "altura": 3838,
+      "licenca": "Public domain",
+      "titulo": "Portrait of Desiderius Erasmus (1469?-1536)",
+      "artista": "Quinten Massijs",
+      "data": "1535"
+    },
+    {
+      "n": 3,
+      "commons": "File:Portrait_of_Erasmus_of_Rotterdam_(1466–1536),_by_Quentin_Matsys_-_Royal_Collection.jpg",
+      "miniatura": "candidatos/erasmus-quentin-matsys-portrait/03.jpg",
+      "largura": 1788,
+      "altura": 2000,
+      "licenca": "Public domain",
+      "titulo": "Portrait of Erasmus of Rotterdam (1466–1536)",
+      "artista": "Quinten Massijs",
+      "data": "1517"
+    },
+    {
+      "n": 4,
+      "commons": "File:Portrait_of_Erasmus_of_Rotterdam_(1466–1536),_by_Quentin_Matsys_-_Galleria_Nazionale_d'Arte_Antica,_Rome.jpg",
+      "miniatura": "candidatos/erasmus-quentin-matsys-portrait/04.jpg",
+      "largura": 1436,
+      "altura": 1600,
+      "licenca": "Public domain",
+      "titulo": "Portrait of Desiderius Erasmus (1466-1536)",
+      "artista": "Quinten Massijs",
+      "data": "1517"
+    },
+    {
+      "n": 5,
+      "commons": "File:Quentin_Massys,_Desiderius_Erasmus_of_Rotterdam,_1467-1469-1536,_Scholar,_Theologian,_and_Satirist,_1519,_NGA_45499.jpg",
+      "miniatura": "candidatos/erasmus-quentin-matsys-portrait/05.jpg",
+      "largura": 4832,
+      "altura": 4832,
+      "licenca": "CC0",
+      "titulo": "Desiderius Erasmus of Rotterdam, 1467/1469-1536, Scholar, Theologian, and Satirist",
+      "artista": "Quinten Massijs",
+      "data": "1519"
+    },
+    {
+      "n": 6,
+      "commons": "File:Quinten_Massys_(1465-6-1530)_-_Desiderius_Erasmus_(1466-1536)_-_RCIN_405759_-_Royal_Collection.jpg",
+      "miniatura": "candidatos/erasmus-quentin-matsys-portrait/06.jpg",
+      "largura": 1331,
+      "altura": 1500,
+      "licenca": "Public domain",
+      "titulo": "Desiderius Erasmus (1466-1536)",
+      "artista": "Quinten Massijs",
+      "data": "1517"
+    },
+    {
+      "n": 7,
+      "commons": "File:Quinten_Massijs_-_Portret_van_Peter_Gilles.JPG",
+      "miniatura": "candidatos/erasmus-quentin-matsys-portrait/07.jpg",
+      "largura": 1286,
+      "altura": 1576,
+      "licenca": "Public domain",
+      "titulo": "Portrait of Peter Gilles (1486-1533)",
+      "artista": "Quinten Massijs / After Quinten Massijs",
+      "data": "after 1517"
+    }
+  ]
+}
