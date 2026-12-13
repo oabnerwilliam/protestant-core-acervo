@@ -790,5 +790,27 @@
     "licenca": "Public domain",
     "largura_original": 2024,
     "altura_original": 2447
+  },
+  {
+    "commons": "File:The_Apostle_Paul_by_Abraham_Bloemaert_Centraal_Museum_6180.jpg",
+    "arquivo": "pinturas/the-apostle-paul-by-abraham-bloemaert-centraal-museum-6180.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AThe_Apostle_Paul_by_Abraham_Bloemaert_Centraal_Museum_6180.jpg",
+    "titulo": "The apostle Paul of Tarsus",
+    "artista": "Abraham Bloemaert",
+    "data": "1631",
+    "licenca": "Public domain",
+    "largura_original": 2833,
+    "altura_original": 3376
+  },
+  {
+    "commons": "File:Apostle_Paul_(Jan_Lievens)_-_Nationalmuseum_-_132629.tif",
+    "arquivo": "pinturas/apostle-paul-jan-lievens-nationalmuseum-132629.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AApostle_Paul_%28Jan_Lievens%29_-_Nationalmuseum_-_132629.tif",
+    "titulo": "Apostle Paul",
+    "artista": "Jan Lievens",
+    "data": "1627",
+    "licenca": "Public domain",
+    "largura_original": 3674,
+    "altura_original": 4047
   }
 ]
