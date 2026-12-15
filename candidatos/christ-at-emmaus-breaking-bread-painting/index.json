@@ -1,0 +1,38 @@
+{
+  "busca": "Christ at Emmaus breaking bread painting",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Leone_ghezzi_painting1.jpg",
+      "miniatura": "candidatos/christ-at-emmaus-breaking-bread-painting/01.jpg",
+      "largura": 2477,
+      "altura": 1469,
+      "licenca": "Public domain",
+      "titulo": "Leone ghezzi painting1",
+      "artista": "Pier Leone Ghezzi",
+      "data": "Unknown date"
+    },
+    {
+      "n": 2,
+      "commons": "File:Detail_van_De_Emmaüsgangers,_RP-T-1949-97.jpg",
+      "miniatura": "candidatos/christ-at-emmaus-breaking-bread-painting/02.jpg",
+      "largura": 5852,
+      "altura": 6360,
+      "licenca": "CC0",
+      "titulo": "Detail van De Emmaüsgangers, RP-T-1949-97",
+      "artista": "Rijksmuseum",
+      "data": "between 1865 and 1930"
+    },
+    {
+      "n": 3,
+      "commons": "File:Stilleven_met_vruchten_en_groenten_met_op_de_achtergrond_Christus_en_de_Emmaüsgangers,_SK-A-2058.jpg",
+      "miniatura": "candidatos/christ-at-emmaus-breaking-bread-painting/03.jpg",
+      "largura": 6256,
+      "altura": 3514,
+      "licenca": "CC0",
+      "titulo": "Stilleven met vruchten en groenten met op de achtergrond Christus en de Emmaüsgangers Still life with fruits and vegetables with Christ in Emmaus",
+      "artista": "Floris van Schooten",
+      "data": "circa 1630"
+    }
+  ]
+}
