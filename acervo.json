@@ -812,5 +812,49 @@
     "licenca": "Public domain",
     "largura_original": 3674,
     "altura_original": 4047
+  },
+  {
+    "commons": "File:Supper_at_Emmaus-Caravaggio_(1601).jpg",
+    "arquivo": "pinturas/supper-at-emmaus-caravaggio-1601.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ASupper_at_Emmaus-Caravaggio_%281601%29.jpg",
+    "titulo": "Supper at Emmaus",
+    "artista": "Caravaggio",
+    "data": "1601 Baroque (late 16 th century",
+    "licenca": "Public domain",
+    "largura_original": 11412,
+    "altura_original": 8117
+  },
+  {
+    "commons": "File:Les_Pèlerins_d'Emmaüs_-_Titien_-_Musée_du_Louvre_Peintures_INV_746_;_MR_517.jpg",
+    "arquivo": "pinturas/les-pelerins-d-emmaus-titien-musee-du-louvre-peintures-inv-746-mr-517.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ALes_P%C3%A8lerins_d%27Emma%C3%BCs_-_Titien_-_Mus%C3%A9e_du_Louvre_Peintures_INV_746_%3B_MR_517.jpg",
+    "titulo": "Les Pèlerins d'Emmaüs Pilgrims at Emmaus",
+    "artista": "Titian",
+    "data": "between circa 1533 and circa 1534",
+    "licenca": "Public domain",
+    "largura_original": 11171,
+    "altura_original": 7414
+  },
+  {
+    "commons": "File:Rembrandt_Harmensz._van_Rijn_023.jpg",
+    "arquivo": "pinturas/rembrandt-harmensz-van-rijn-023.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ARembrandt_Harmensz._van_Rijn_023.jpg",
+    "titulo": "The Supper at Emmaus",
+    "artista": "Rembrandt",
+    "data": "1648",
+    "licenca": "Public domain",
+    "largura_original": 2536,
+    "altura_original": 2646
+  },
+  {
+    "commons": "File:The_Supper_at_Emmaus,_by_Rembrandt.jpg",
+    "arquivo": "pinturas/the-supper-at-emmaus-by-rembrandt.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AThe_Supper_at_Emmaus%2C_by_Rembrandt.jpg",
+    "titulo": "The Supper at Emmaus",
+    "artista": "Rembrandt",
+    "data": "1629",
+    "licenca": "Public domain",
+    "largura_original": 1944,
+    "altura_original": 1758
   }
 ]
