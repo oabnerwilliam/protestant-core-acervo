@@ -856,5 +856,38 @@
     "licenca": "Public domain",
     "largura_original": 1944,
     "altura_original": 1758
+  },
+  {
+    "commons": "File:Saint_Jerome_Writing-Caravaggio_(1605-6).jpg",
+    "arquivo": "pinturas/saint-jerome-writing-caravaggio-1605-6.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ASaint_Jerome_Writing-Caravaggio_%281605-6%29.jpg",
+    "titulo": "Saint Jerome",
+    "artista": "Caravaggio",
+    "data": "between 1605 and 1606",
+    "licenca": "Public domain",
+    "largura_original": 8708,
+    "altura_original": 6212
+  },
+  {
+    "commons": "File:Albrecht_Dürer,_Saint_Jerome_in_His_Study,_1514,_NGA_35095.jpg",
+    "arquivo": "pinturas/albrecht-durer-saint-jerome-in-his-study-1514-nga-35095.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AAlbrecht_D%C3%BCrer%2C_Saint_Jerome_in_His_Study%2C_1514%2C_NGA_35095.jpg",
+    "titulo": "Der heilige Hieronymus im Gehäus.",
+    "artista": "Albrecht Dürer",
+    "data": "1514",
+    "licenca": "CC0",
+    "largura_original": 3058,
+    "altura_original": 4000
+  },
+  {
+    "commons": "File:Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg",
+    "arquivo": "pinturas/antonello-da-messina-st-jerome-in-his-study-national-gallery-london.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AAntonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg",
+    "titulo": "Saint Jerome in his Study",
+    "artista": "Antonello da Messina",
+    "data": "circa 1474",
+    "licenca": "Public domain",
+    "largura_original": 4731,
+    "altura_original": 6000
   }
 ]
