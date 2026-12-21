@@ -1,0 +1,27 @@
+{
+  "busca": "Resurrection of Lazarus Juan de Flandes",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Juan_de_Flandes_001.jpg",
+      "miniatura": "candidatos/resurrection-of-lazarus-juan-de-flandes/01.jpg",
+      "largura": 2147,
+      "altura": 3051,
+      "licenca": "Public domain",
+      "titulo": "The Resurrection of Lazarus",
+      "artista": "Juan de Flandes",
+      "data": "between 1514 and 1519"
+    },
+    {
+      "n": 2,
+      "commons": "File:Juan_de_Flandes_001FXD.jpg",
+      "miniatura": "candidatos/resurrection-of-lazarus-juan-de-flandes/02.jpg",
+      "largura": 2147,
+      "altura": 3051,
+      "licenca": "Public domain",
+      "titulo": "The Raising of Lazarus",
+      "artista": "Juan de Flandes",
+      "data": "between 1514 and 1519"
+    }
+  ]
+}
