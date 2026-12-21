@@ -911,5 +911,38 @@
     "licenca": "CC0",
     "largura_original": 4536,
     "altura_original": 5868
+  },
+  {
+    "commons": "File:Juan_de_Flandes_001.jpg",
+    "arquivo": "pinturas/juan-de-flandes-001.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AJuan_de_Flandes_001.jpg",
+    "titulo": "The Resurrection of Lazarus",
+    "artista": "Juan de Flandes",
+    "data": "between 1514 and 1519",
+    "licenca": "Public domain",
+    "largura_original": 2147,
+    "altura_original": 3051
+  },
+  {
+    "commons": "File:The_Raising_of_Lazarus-_The_Larger_Plate_MET_DP814427.jpg",
+    "arquivo": "pinturas/the-raising-of-lazarus-the-larger-plate-met-dp814427.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AThe_Raising_of_Lazarus-_The_Larger_Plate_MET_DP814427.jpg",
+    "titulo": "The Raising of Lazarus: The Larger Plate",
+    "artista": "Rembrandt",
+    "data": "circa 1632",
+    "licenca": "CC0",
+    "largura_original": 2610,
+    "altura_original": 3682
+  },
+  {
+    "commons": "File:Rembrandt_van_Rijn,_The_Raising_of_Lazarus_-_Small_Plate,_1642,_NGA_61320.jpg",
+    "arquivo": "pinturas/rembrandt-van-rijn-the-raising-of-lazarus-small-plate-1642-nga-61320.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ARembrandt_van_Rijn%2C_The_Raising_of_Lazarus_-_Small_Plate%2C_1642%2C_NGA_61320.jpg",
+    "titulo": "The Raising of Lazarus: Small Plate",
+    "artista": "Rembrandt van Rijn",
+    "data": "1642",
+    "licenca": "CC0",
+    "largura_original": 3090,
+    "altura_original": 4000
   }
 ]
