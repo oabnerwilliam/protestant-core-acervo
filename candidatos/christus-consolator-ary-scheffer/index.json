@@ -1,0 +1,82 @@
+{
+  "busca": "Christus Consolator Ary Scheffer",
+  "candidatos": [
+    {
+      "n": 1,
+      "commons": "File:Ary_Scheffer_-_Christus_Consolator_-_Google_Art_Project.jpg",
+      "miniatura": "candidatos/christus-consolator-ary-scheffer/01.jpg",
+      "largura": 4308,
+      "altura": 3181,
+      "licenca": "Public domain",
+      "titulo": "Christus Consolator",
+      "artista": "Ary Scheffer",
+      "data": "1851"
+    },
+    {
+      "n": 2,
+      "commons": "File:Ary_Scheffer_-_Christus_Consolator_-_DM-S-55_-_Dordrechts_Museum.jpg",
+      "miniatura": "candidatos/christus-consolator-ary-scheffer/02.jpg",
+      "largura": 2288,
+      "altura": 1681,
+      "licenca": "Public domain",
+      "titulo": "Christus Consolator Christ the Consoler",
+      "artista": "Ary Scheffer",
+      "data": "1837"
+    },
+    {
+      "n": 3,
+      "commons": "File:Christus_Consolator,_objectnr_A_11254.tif",
+      "miniatura": "candidatos/christus-consolator-ary-scheffer/03.jpg",
+      "largura": 3508,
+      "altura": 2631,
+      "licenca": "Public domain",
+      "titulo": "Christus Consolator, objectnr A 11254",
+      "artista": "Amsterdam Museum",
+      "data": "1842"
+    },
+    {
+      "n": 4,
+      "commons": "File:Christus_Consolator,_objectnr_SA_2059.tif",
+      "miniatura": "candidatos/christus-consolator-ary-scheffer/04.jpg",
+      "largura": 3508,
+      "altura": 2676,
+      "licenca": "Public domain",
+      "titulo": "Christus Consolator, objectnr SA 2059",
+      "artista": "Ary Scheffer (schilder)",
+      "data": "1837"
+    },
+    {
+      "n": 5,
+      "commons": "File:Christus_Consolator,_RP-P-1913-654.jpg",
+      "miniatura": "candidatos/christus-consolator-ary-scheffer/05.jpg",
+      "largura": 7518,
+      "altura": 5654,
+      "licenca": "CC0",
+      "titulo": "Christus Consolator, RP-P-1913-654",
+      "artista": "Rijksmuseum",
+      "data": "1842"
+    },
+    {
+      "n": 6,
+      "commons": "File:Christus_consolator,_RP-P-1905-2994.jpg",
+      "miniatura": "candidatos/christus-consolator-ary-scheffer/06.jpg",
+      "largura": 7049,
+      "altura": 5777,
+      "licenca": "CC0",
+      "titulo": "Christus consolator, RP-P-1905-2994",
+      "artista": "Rijksmuseum",
+      "data": "between 1845 and 1900"
+    },
+    {
+      "n": 7,
+      "commons": "File:Christus_Consolator,_RP-P-OB-63.075.jpg",
+      "miniatura": "candidatos/christus-consolator-ary-scheffer/07.jpg",
+      "largura": 6836,
+      "altura": 5642,
+      "licenca": "CC0",
+      "titulo": "Christus Consolator, RP-P-OB-63.075",
+      "artista": "Rijksmuseum",
+      "data": "1840"
+    }
+  ]
+}
